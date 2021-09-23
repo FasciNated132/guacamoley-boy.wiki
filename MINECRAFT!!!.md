@@ -1,1 +1,1 @@
-I am making a 2d versin of Minecraft by using Bennimus studios minecraft.
+I am making a 2d version of Minecraft by using Bennimus studios minecraft.
